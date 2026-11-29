@@ -20,8 +20,9 @@ Write-Host "2. Deploying $pkgPath to $chainId ..."
 $pass | & $gnokey maketx addpkg `
   -pkgpath $pkgPath `
   -pkgdir "$proj\realm" `
-  -gas-fee "1000000ugnot" `
-  -gas-wanted "15000000" `
+  -gas-fee "5000000ugnot" `
+  -gas-wanted "80000000" `
+  -max-deposit "25000000ugnot" `
   -broadcast `
   -chainid $chainId `
   -remote $remote `
@@ -40,8 +41,9 @@ $pass | & $gnokey maketx call `
   -args "72" `
   -args "" `
   -send "1000000ugnot" `
-  -gas-fee "1000000ugnot" `
-  -gas-wanted "5000000" `
+  -gas-fee "2000000ugnot" `
+  -gas-wanted "10000000" `
+  -max-deposit "5000000ugnot" `
   -broadcast `
   -chainid $chainId `
   -remote $remote `
@@ -60,8 +62,9 @@ $pass | & $gnokey maketx call `
   -args "96" `
   -args "" `
   -send "1250000ugnot" `
-  -gas-fee "1000000ugnot" `
-  -gas-wanted "5000000" `
+  -gas-fee "2000000ugnot" `
+  -gas-wanted "10000000" `
+  -max-deposit "5000000ugnot" `
   -broadcast `
   -chainid $chainId `
   -remote $remote `

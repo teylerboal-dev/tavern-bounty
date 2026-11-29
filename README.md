@@ -4,10 +4,29 @@
 
 > Built for the **Gnome Tavern Hackathon | Gno.land** (`onyx-1` Testnet, Gno `v1.8.0`).
 >
-> **Live Interactive Web App:** https://teylerboal-dev.github.io/tavern-bounty/
-> **Demo Video (HD MP4):** https://cdn.jsdelivr.net/gh/teylerboal-dev/tavern-bounty@main/docs/tavernbounty-demo.mp4
-> **Target Onyx Realm Path:** `gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty`
-> **Target Onyx `gnoweb` URL:** https://onyx.testnets.gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty
+> - **Live Onyx `gnoweb` Realm:** https://onyx.testnets.gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty
+> - **Live Quest Detail (`0000001`, Completed):** https://onyx.testnets.gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty:quest/0000001
+> - **Live Guild Crest (`Journeyman`, 100 XP):** https://onyx.testnets.gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty:guild/g1j73gzjdweqahuty80fas5p70zjh7q2kghsne4t
+> - **Live Hall of Fame:** https://onyx.testnets.gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty:leaderboard
+> - **Live Companion Web App (Reads `onyx-1` via `vm/qrender`):** https://teylerboal-dev.github.io/tavern-bounty/
+> - **HD Demo Video (MP4):** https://cdn.jsdelivr.net/gh/teylerboal-dev/tavern-bounty@main/docs/tavernbounty-demo.mp4
+
+---
+
+## Live Onyx (`onyx-1`) Deployment & Verified Transaction Ledger
+
+Deployed and exercised end-to-end on **`onyx-1`** (`https://rpc.onyx.testnets.gno.land:443`) on Nov 29, 2026 (`3` live quests, `2.25 GNOT` escrowed, `1.5 GNOT` atomically paid out, `Journeyman` rank unlocked):
+
+| Action | Block Height | Transaction Hash |
+| :--- | :---: | :--- |
+| **`addpkg` (`tavernbounty` realm)** | `1,497,032` | `e6uT+QXsbRX3W00nRgUDQg6DW+mT0g5xu4SUDjvt09I=` |
+| `PostQuest` #1 (`1.0 GNOT`, 2 milestones) | `1,497,077` | `8/iupWKgZHqrSSpw/ss1CWHjI7Il8Hun8ZjAN9YWG3I=` |
+| `SponsorQuest` #1 (`+0.5 GNOT` pro-rata top-up) | `1,497,079` | `7Ex18wDSj3he4l8bn1nKlLH1fGnW2WdVY/zO0rtivSY=` |
+| `ClaimQuest` #1 (by `g1j73gzj...sne4t`) | `1,497,081` | `xts/uvDiMhTIjVPN/2qT9t3woQr8JBfvPNK/I6nrtxU=` |
+| `SubmitMilestone` #1 M0 & M1 | `1,497,086` / `1,497,090` | `zbfaU5XQEcBygs+EfJexel4EE9FtPu0bi0ZA2F6oYTQ=` / `o0ksp3afu0CFP2a41Qo99XnuVADnuipxrAcy67QnSGo=` |
+| `ApproveMilestone` #1 M0 & M1 (`1.5 GNOT` paid → `COMPLETED` + `100 XP`) | `1,497,093` / `1,497,095` | `Q0DcOr6Ktt45cK/yiaPFXcSPnGNhtkdEVzqqYUGRRXc=` / `k0eWMj2tYJSOQNHCNlUUvXJ0i52hx2NvbVh8q2tKmhk=` |
+| `PostQuest` #2 (`1.25 GNOT`, `OPEN`) | `1,497,097` | `Tb7JI5Unx7hN5iCpcGh0xQjqR8zuvRJXqfG1qLft4JI=` |
+| `PostQuest` #3 (`1.0 GNOT`, `ACTIVE` + M0 `SUBMITTED`) | `1,497,099`–`1,497,105` | `rkCFCmWH4OvWiokbpRI/xKlZM/k18kVwa2NJ+USsml4=` / `R7AFH4P5MQV0JKxqIC7XLNqq5m+aX/tJ5sStP5izGo4=` / `I6/XAljIsTBKD8v7TJ5JvT1tnQyNOVG/GQgKDIMQmlU=` |
 
 ---
 
